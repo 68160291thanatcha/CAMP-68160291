@@ -1,4 +1,4 @@
-/ts/<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" dir="ltr" data-color-theme="Blue_Theme" class="light selected" data-layout="vertical"
 	data-boxed-layout="boxed" data-card="shadow">
 
