@@ -18,6 +18,31 @@
 <link rel="stylesheet" href="/dist/assets/css/theme.css" />
 	<title>TailwindAdmin TailwindCSS HTML Admin Template</title>
 	<link rel="stylesheet" href="/dist/assets/libs/owl.carousel/dist/assets/owl.carousel.min.css">
+<style>
+  :root {
+    --color-primary: #8CB369 !important;     
+    --color-secondary: #F4B6C2 !important;   
+    --color-lightprimary: #F2F7EE !important;
+    --color-lightsecondary: #FDF2F4 !important;
+  }
+
+  body {
+    background-color: #FAF9F6 !important;
+  }
+
+  .bg-primary, .btn-primary {
+    background-color: #8CB369 !important;
+    border-color: #8CB369 !important;
+  }
+
+  .bg-primary:hover, .btn-primary:hover {
+    background-color: #7A9F59 !important;
+  }
+
+  .text-primary {
+    color: #6B8E4E !important;
+  }
+</style>
 </head>
 
 <body class="DEFAULT_THEME  bg-white dark:bg-dark">
